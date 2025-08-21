@@ -1,0 +1,24 @@
+{
+  "name": "gemini",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Manoj-1331/prompting#readme",
+  "bugs": {
+    "url": "https://github.com/Manoj-1331/prompting/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manoj-1331/prompting.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "openai": "^5.13.1"
+  }
+}
